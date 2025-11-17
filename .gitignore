@@ -1,0 +1,11 @@
+__pycache__/
+.vscode/
+*.pyc
+.env/
+*.npy
+*.pth
+*.dcm
+*.pt
+runs/
+outputs/
+data/
